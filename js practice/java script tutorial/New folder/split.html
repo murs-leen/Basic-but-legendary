@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Split</title>
+</head>
+<body>
+
+    <script>
+        function split(haystack,braker){
+            let str ='';
+            let index = 0;
+            let result_arr = [];
+            for(let i = 0; i<haystack.length; i++ ){
+
+                if(haystack[i] === braker){
+                    
+                    result_arr[index] = str;
+                    str = '';
+                    index++;
+                }else{
+                    str += haystack[i];
+                }
+            }
+            result_arr[index] = str;
+            return result_arr;
+        }
+       let output =  split("Thats a great shot"," ");
+       console.log(output);
+    </script>
+</body>
+</html>

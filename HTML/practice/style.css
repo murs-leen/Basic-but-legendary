@@ -1,0 +1,14 @@
+h1{
+    color: red;
+    background-color: black;
+    font-size: 64px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-weight:500;
+}
+span{
+    color: blue;
+    font-size: 60px;
+    font-weight: 700;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: antiquewhite;
+}

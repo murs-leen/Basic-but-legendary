@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        #elm1{
+            height: 100px;
+            width: 100px;
+            background-color: red;
+        }
+        .boxs{
+            height: 200px;
+            width: 200px;
+            background-color: aquamarine;
+            font-size: large;
+            border: 5px solid black;
+        }
+    </style>
+</head>
+<body>
+    <div id="elm1"></div>
+    <div class="boxs"></div>
+    <div class="boxs"></div>
+    <input type="text" name="" id="text-input">
+
+    <button id="click">
+       click!
+    </button>
+    <DIV>
+        <input type="text" id="input_name">
+        <input type="number" id="input_rollno">
+        <input type="text" id="input_index">
+        <button id="btn_addperson">
+            Add person!
+        </button>
+    </DIV>
+
+    <script src="practice.js"></script>
+    <script src="practice2.js"></script>
+    <script>
+        let input_name = document.getElementById("input_name");
+        let input_num = document.getElementById('input_rollno');
+        let input_index = document.getElementById('input_index');
+        console.log(input_name,input_num,input_index);
+        let btn_addperson = document.getElementById('btn_addperson');
+        btn_addperson.onclick = function(){
+            let input_value = input_name.value;
+            let inp_num = input_rollno.value;
+            let inp_ind = input_index.value;
+            const object = {
+                name : input_value,
+                age : inp_num,
+            }
+            database[inp_ind] = object;
+        }
+
+        function mySetTimeout(cb_do, time){
+            //alskdjfa;sdkljfalskf
+            //ads;lfkasdlfkjal;dkf
+            //a;slkdfjlkdf;lkasjd
+            //a;lkdsfjakldsfjlk;as
+            cb_do();
+        }
+
+        function mytestfun(){
+            alert('hi')
+        }
+        let num = 0;
+        mySetTimeout(num,1000);
+        mySetTimeout(function(){
+            alert('hi annomus')
+        }, 1000)
+    </script>
+    
+</body>
+</html>

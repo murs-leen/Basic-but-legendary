@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+    <script>
+        function circularBtn(color){ // constructive funs
+            this.shape = 'circle'
+            this.color = color
+            this.radius =2
+        }
+      let redbtn =   new circularBtn('red');
+      let greenbtn = new circularBtn('green');
+
+    var ans = (function(){ //iife funcs
+        var private = 12;
+        return{
+            val : function(){
+                console.log(private);
+            }
+        }
+      })()
+
+    </script>
+</body>
+</html>

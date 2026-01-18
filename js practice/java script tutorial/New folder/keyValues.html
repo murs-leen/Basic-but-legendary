@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+</body>
+
+<script>
+    var obj = {
+        do: null,
+        done: null,
+        addEventListener : function(event, handler){
+            if(typeof event != "string")
+            console.error("Invalid data type of event....")
+            if(typeof handler != "function")
+            console.error("Invalid data type of handler....")
+            if(event == "do"){
+                this.do = handler
+            }
+            else if(event == "done"){ 
+                this.done = handler;
+            }
+            else{
+                console.error("Invlaid event type....")
+            }
+
+        }
+    }
+</script>
+
+</html>

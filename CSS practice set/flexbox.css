@@ -1,0 +1,40 @@
+body{
+    text-align:center;
+}
+#container{
+    height: 400px;
+    width: 700px;
+    border: 3px solid black;
+    display: flex;
+    flex-direction:row;
+    justify-content:center;
+    align-items: center;
+    /* flex-wrap: wrap; */
+    /* align-content: center; */
+}
+div{
+    height: 200px;
+    width: 300px;
+    display: inline-block;
+    border: 2px solid black;
+}
+#b1{
+    background-color: rgb(163, 64, 255);
+    transition: all;
+    transition-timing-function: 1s;
+    transition-duration: 1s;
+}
+#b2{
+    background-color: rgb(223, 79, 79);
+
+}
+#b3{
+    background-color: rgb(74, 74, 255);
+}
+#b4{
+    background-color: aquamarine;
+    
+}
+#b5{
+    background-color: antiquewhite;
+}

@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>practice page 1</title>
+    <style>
+        #header{
+            background-color: green;
+            font-size: 50px;
+            font-weight: bolder;
+            color: white;
+            text-align: center;
+            padding: 60px;
+            font-family: Helvetica, Arial, sans-serif;
+        }
+        
+        #menu{
+            background-color: rgb(95, 95, 95);
+            padding: 20px;
+        }
+        #menu a{
+            text-decoration: none;
+            font-size:20px;
+            color: white;
+            margin-right: 30px;
+        }
+        #menu a:hover {
+            color: rgb(63, 63, 63);
+            text-decoration: underline;
+            background-color: rgb(169, 169, 169);
+        }
+        .col h2{
+            color: green;
+            text-align: center;
+            font-family: Helvetica, Arial, sans-serif;
+
+        }
+        .col{
+            width: 30.33%;
+            float:left;
+            text-align: justify;
+            padding: 1.5%;
+            line-height: 20px;
+            text-transform:none;
+        }
+        /* Small devices (portrait tablets and large phones, 600px and up) */
+        @media only screen and (max-width: 600px) {
+            .col {
+                width: 98%;
+                padding: 1%;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div id="header">
+        GeeksforGeeks
+    </div>
+    <div id="menu">
+        <a href="#">Algo</a>
+        <a href="#">DS</a>
+        <a href="#">Language</a>
+    </div>
+
+    <div class="col">
+        <h2>Column A</h2>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Officiis, iste. Doloremque illo reiciendis quisquam porro tenetur dicta? Quibusdam voluptates eligendi libero sint, sapiente, quidem cupiditate voluptatum fugit, officia commodi quisquam.</p>
+    </div>
+    <div class="col">
+        <h2>Column B</h2>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Officiis, iste. Doloremque illo reiciendis quisquam porro tenetur dicta? Quibusdam voluptates eligendi libero sint, sapiente, quidem cupiditate voluptatum fugit, officia commodi quisquam.</p>
+    </div>
+     <div class="col">
+        <h2>Column C</h2>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Officiis, iste. Doloremque illo reiciendis quisquam porro tenetur dicta? Quibusdam voluptates eligendi libero sint, sapiente, quidem cupiditate voluptatum fugit, officia commodi quisquam.</p>
+    </div>
+</body>
+</html>

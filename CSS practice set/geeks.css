@@ -1,0 +1,85 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+#header{
+    width: 100%;
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold;
+    text-align: center;
+    line-height: 2.5em;
+    background-color: green;
+    font-size: 5em;     
+    height: 2.5em;
+}
+#nav-bar{
+    /* width: 100%; */
+    padding: 1.5em;
+    background-color: rgb(158, 158, 158);
+}
+.anchor-tag{
+    padding: 0.8em;
+    color: white;
+    text-decoration: none;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 1.3em; 
+    font-weight: bold;
+}
+.anchor-tag:hover{
+    background-color: white;
+    color: rgb(140, 140, 140);
+}
+.col h2{
+    color: green;
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: center;
+}
+.col{
+    width: 25%;
+    float:left;
+    text-align: justify;
+    padding: 1.5%;
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.4em;
+}
+
+@media screen and (max-width: 900px)
+ {
+    .col{
+        width: 33.33%;
+        padding: 2%;
+        float: right;
+        
+    }
+    #nav-bar{
+        padding: 1em;
+    }
+    
+}
+@media screen and (max-width: 630px)
+ {
+    .col{
+        width: 50%;
+        padding: 2%;
+        
+    }
+    
+}
+@media screen and (max-width: 600px)
+ {
+    #header{
+        transition: text;
+        font-size: 3em;
+    }
+    .anchor-tag{
+        font-size: 1.2em;
+    }
+    .col{
+        width: 100%;
+        padding: 3%;
+        
+    }
+    
+}

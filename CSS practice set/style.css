@@ -1,0 +1,24 @@
+#box{
+    background-color: rgb(86, 0, 117);
+    color: white;
+}
+        /* we can use multiple selector to apply one property */
+/* h1,h2,h3{
+    color:  rgb(137, 0, 168);
+} */
+h2{
+    font-weight: 400;
+}
+button{
+    color: rgb(255, 255, 255);
+    background-color: rgb(22, 31, 31);
+}
+p{
+    text-align: center;
+}
+.p2{
+    /* start means left and end means right */
+    text-align: start;
+    text-decoration:dotted underline;
+    text-decoration-color: brown;
+}
